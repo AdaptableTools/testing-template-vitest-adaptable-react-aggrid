@@ -11,9 +11,9 @@
     "postinstall": "patch-package"
   },
   "dependencies": {
-    "@adaptabletools/adaptable-react-aggrid": "~22.0.0",
-    "ag-grid-enterprise": "35.0.1",
-    "ag-grid-react": "35.0.1",
+    "@adaptabletools/adaptable-react-aggrid": "~24.1.0",
+    "ag-grid-enterprise": "~36.3.0",
+    "ag-grid-react": "~36.3.0",
     "cross-env": "^7.0.3",
     "extensionless": "^1.9.7",
     "patch-package": "^8.0.0",
